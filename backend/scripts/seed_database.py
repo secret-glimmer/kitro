@@ -1,3 +1,9 @@
+import sys
+from pathlib import Path
+
+# Add the backend directory to Python path so we can import app
+backend_dir = Path(__file__).parent.parent
+sys.path.insert(0, str(backend_dir))
 from faker import Faker
 from sqlalchemy.orm import Session
 from app.core.database import SessionLocal, engine, Base
@@ -102,7 +108,7 @@ def seed_products(db: Session):
 def seed_sales(db: Session, products):
     """Seed sales data for the last year"""
     sales = []
-    now = datetime.utcnow()
+    now = datetime.now()
     
     for product in products:
         # Create sales over the past year

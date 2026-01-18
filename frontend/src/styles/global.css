@@ -1,0 +1,25 @@
+/* 
+ * Colors should match constants/colors.ts
+ * text.primary: #85837C
+ * background.default: #F7F3E8
+ */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'ABC Favorit Regular', sans-serif;
+  color: #85837C; /* colors.text.primary */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #F7F3E8; /* colors.background.default */
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
